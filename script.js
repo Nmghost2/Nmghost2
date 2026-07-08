@@ -107,6 +107,7 @@ document.querySelector('.buttons').addEventListener('click', (e) => {
     inputDigit(value);
   }
 
+  btn.blur();
   updateDisplay();
 });
 
